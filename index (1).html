@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinkedIn Personal Branding &amp; Growth Strategist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@600&display=block" rel="stylesheet">
+<style>
+:root{--navy:#101d2a;--blue:#2878b9;--deep:#003256;--gold:#e7a94a;--text:#53606f;--line:#e0e3e6;--field:#bac8d9;--soft:#f5f7fa}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 16px/24px Inter,system-ui,sans-serif;color:var(--text);background:#fff;overflow-wrap:break-word}
+section[id],#top{scroll-margin-top:0}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;color:var(--navy)}
+h2{font-size:36px;line-height:44px;letter-spacing:-.4px}
+.wrap{width:100%;max-width:1280px;margin:0 auto;padding:0 32px}
+.sec{padding:80px 0}
+.soft{background:var(--soft)}
+.eyebrow{font-weight:600;font-size:13px;line-height:20px;letter-spacing:.65px;color:var(--deep);margin-bottom:8px}
+.ic{position:relative;display:inline-block;flex:none}
+.ic>span{position:absolute}
+.ic img{position:absolute;width:100%;height:100%;max-width:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:16px 32px;font:600 15px/20px Inter,system-ui,sans-serif;letter-spacing:.1px;background:var(--blue);color:#fff;border:.67px solid transparent;box-shadow:0 1px 1px #0000000d;cursor:pointer;text-align:center}
+.btn:hover{filter:brightness(.95)}
+.btn.ghost{background:#fff;color:var(--navy);border-color:var(--field)}
+.btn.gold{background:var(--gold);color:var(--navy)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+header{border-bottom:.67px solid var(--line)}
+.head{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:8px;min-height:44px}
+.logo{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--navy);color:var(--gold);font:700 20px/28px 'Playfair Display',serif}
+.bname{font:600 20px/28px 'Playfair Display',serif;letter-spacing:-.1px;color:var(--navy)}
+.head nav{display:flex;gap:32px}
+.head nav a{font-weight:600;font-size:15px;line-height:44px}
+.head .btn{padding:0 24px;height:44px}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.copy{display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.tag{display:flex;align-items:center;gap:8px;padding:7px 15px;border:.67px solid var(--line);border-radius:99px;background:var(--soft);font-weight:600;font-size:13px;line-height:20px;letter-spacing:.4px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--gold);flex:none}
+h1{font-size:clamp(36px,4.4vw,56px);line-height:1.14;letter-spacing:-.75px}
+.lead{font-size:18px;line-height:28px}
+.actions{display:flex;flex-wrap:wrap;gap:16px;padding-top:4px}
+.trust{border-top:.67px solid var(--line);padding-top:9px;font-size:14px;width:100%}
+.visual{position:relative;background:var(--soft);border:.67px solid var(--line);border-radius:24px;padding:24px}
+.photo{height:540px;overflow:hidden;border-radius:16px;background:var(--field)}
+.photo img{width:100%;aspect-ratio:534.667/715.167;object-fit:cover}
+.snap{position:absolute;left:-24px;top:390px;width:384px;padding:24px;background:#fff;border:.67px solid var(--line);border-radius:16px;box-shadow:0 10px 15px #0000001a,0 4px 6px #0000001a}
+.snap-top,.snap-id{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.in{width:32px;height:32px;border-radius:6px;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:600;font-size:13px}
+.snap b{display:block;font-weight:600;font-size:15px;line-height:20px;color:var(--navy)}
+.snap small,.snap dt{display:block;font-weight:500;font-size:12px;line-height:16px;letter-spacing:.5px;color:var(--text)}
+.pill{padding:4px 10px;border-radius:99px;background:#e9f1ff;color:var(--deep);font-weight:500;font-size:12px;line-height:16px}
+.bars{display:flex;align-items:flex-end;gap:8px;height:66px;margin-top:15px;border-bottom:.67px solid var(--line);padding-bottom:1px}
+.bars i{flex:1;border-radius:6px}
+.snap dl{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:15px}
+.snap dd{font-weight:600;font-size:18px;color:var(--navy)}
+.snap dd.blue{color:var(--blue)}
+
+#services{border-top:.67px solid var(--line)}
+.intro{max-width:672px}
+.intro>p:last-child{padding-top:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}
+.card{background:#fff;border:.67px solid var(--line);border-radius:16px;padding:32px;box-shadow:0 1px 1px #0000000d}
+.pillar{display:flex;flex-direction:column;align-items:flex-start}
+.badge{width:48px;height:48px;border-radius:12px;display:grid;place-items:center}
+.badge span{font-size:20px;width:20px;overflow:hidden;white-space:nowrap}
+.badge.a{background:#e9f1ff;color:var(--deep)}.badge.b{background:#ffeedc;color:#452b00}.badge.c{background:var(--navy);color:#fff}
+.pillar h3{font-weight:600;font-size:26px;line-height:32px;padding-top:16px}
+.pillar p{padding:8px 0 24px;max-width:260px;flex:1}
+.tick{display:flex;align-items:center;gap:8px;width:100%;padding-top:16px;border-top:.67px solid var(--line);color:var(--navy);font-weight:600;font-size:13px;line-height:20px;letter-spacing:.4px}
+
+.dark{background:var(--navy)}
+.dark h2{color:#fff}
+.dark .eyebrow{color:var(--gold)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:48px}
+.stat{display:flex;flex-direction:column;gap:16px;padding:32px;border:.67px solid #3b4856;border-radius:16px;background:#3b485666}
+.stat dd{font:700 44px/48px 'Playfair Display',serif;letter-spacing:-.5px;color:var(--gold)}
+.stat dt{font-weight:600;font-size:18px;color:#fff}
+
+#contact{border-bottom:.67px solid var(--line)}
+.contact{display:grid;grid-template-columns:minmax(0,493fr) minmax(0,691fr);gap:32px;align-items:start}
+.contact .lead{padding-top:16px;max-width:450px}
+.perks{list-style:none;display:grid;gap:16px;margin-top:32px;padding:24px;background:#fff;border:.67px solid var(--line);border-radius:16px}
+.perks li{display:flex;gap:12px;font-size:14px;line-height:20px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:40px;background:#fff;border:.67px solid var(--line);border-radius:24px;box-shadow:0 1px 1px #0000000d}
+label{display:grid;gap:4px;font-weight:600;font-size:13px;line-height:20px;letter-spacing:.4px;color:var(--navy)}
+.full,form .btn,.status{grid-column:1/-1}
+input{width:100%;height:52px;padding:12px 16px;border:.67px solid var(--field);border-radius:0;font:400 16px Inter,system-ui,sans-serif;color:var(--navy);background:#fff}
+input::placeholder{color:var(--text)}
+.field{position:relative}
+.field input{padding-left:44px}
+.field .ic{position:absolute;left:14px;top:14px}
+.btn:disabled{opacity:.6;cursor:wait}
+.status{display:none;font-size:14px;font-weight:600}
+.status.ok{display:block;color:#176b3a}
+.status.err{display:block;color:#b3261e}
+
+.reviews .eyebrow{color:var(--blue)}
+.review{display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:32px;background:var(--soft);border:.67px solid var(--line);border-radius:16px}
+.stars{display:flex;gap:4px}
+blockquote{padding-top:16px;color:var(--navy)}
+.who{display:flex;align-items:center;gap:12px;padding-top:16px;border-top:.67px solid var(--line)}
+.who img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:.67px solid var(--line)}
+.who h3{font:600 18px/24px Inter,system-ui,sans-serif}
+.who p{font-size:14px;line-height:20px}
+
+#faq{border-top:.67px solid var(--line)}
+.faq{max-width:896px}
+.faq .eyebrow,.faq h2{text-align:center}
+.list{display:grid;gap:16px;margin-top:48px}
+details{background:#fff;border:.67px solid var(--line);border-radius:12px}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;min-height:44px;cursor:pointer;font-weight:600;font-size:18px;color:var(--navy)}
+summary::-webkit-details-marker{display:none}
+details[open] .chev{transform:rotate(180deg)}
+details p{border-top:.67px solid var(--line);padding:9px 24px 20px;line-height:26px}
+
+footer{padding:80px 0 32px;color:#bac8d9}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-bottom:48px;border-bottom:.67px solid #3b4856}
+.cta>div{max-width:576px}
+.cta p{padding-top:8px}
+.mid{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:24px;padding:40px 0}
+footer .logo{width:36px;height:36px;background:var(--blue);color:#fff;font-size:18px}
+footer .bname{color:#fff}
+footer nav{display:flex;flex-wrap:wrap;gap:24px;font-size:14px;line-height:44px}
+.social{display:flex;gap:16px}
+.social a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#3b485680}
+.legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:24px;border-top:.67px solid #3b4856;font-size:14px;line-height:20px}
+
+@media(max-width:1000px){
+ .hero,.contact{grid-template-columns:minmax(0,1fr)}
+ .grid3{grid-template-columns:minmax(0,1fr)}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .head{flex-wrap:wrap;padding-top:12px}
+ .head nav{order:3;width:100%;justify-content:center}
+ .cta{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:600px){
+ .wrap{padding:0 20px}
+ .sec{padding:56px 0}
+ h2{font-size:28px;line-height:36px}
+ .head .btn{display:none}
+ .head nav{gap:24px}
+ .actions,.actions .btn{width:100%}
+ .visual{padding:12px}
+ .photo{height:auto;aspect-ratio:4/5}
+ .snap{position:static;width:auto;margin-top:-48px;position:relative;left:auto;top:auto}
+ .stats,form{grid-template-columns:minmax(0,1fr)}
+ form{padding:24px}
+}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap head"><a class="brand" href="#top"><span class="logo">EV</span><span class="bname">[Brand Logo]</span></a>
+<nav aria-label="Primary navigation"><a href="#services">Services</a><a href="#results">Results</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></nav>
+<a class="btn" href="#contact">Let's Grow Your LinkedIn</a></div></header>
+<main>
+<section class="sec"><div class="wrap hero">
+<div class="copy">
+<p class="tag"><i></i>LinkedIn Personal Branding &amp; Growth Strategist</p>
+<h1>From Invisible to In-Demand. Let's Make LinkedIn Work for You.</h1>
+<p class="lead">You have the expertise. You have the experience. Now it's time the right people noticed.</p>
+<div class="actions"><a class="btn" href="#contact">Let's Grow Your LinkedIn <span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:14.66%"><img src="assets/457d9d03550f8d9f.svg" alt=""></span></span></a><a class="btn ghost" href="#services">See How It Works</a></div>
+<p class="trust">Trusted by entrepreneurs, founders, consultants, job seekers, and executives ready to become recognised voices in their industries.</p>
+</div>
+<div class="visual">
+<div class="photo"><img src="assets/4fe223a84b8a360a.png" alt="Portrait of a LinkedIn growth strategist"></div>
+<div class="snap">
+<div class="snap-top"><div class="snap-id"><span class="in">in</span><div><b>LinkedIn Authority</b><small>90-Day Growth Snapshot</small></div></div><span class="pill">Active</span></div>
+<div class="bars" aria-hidden="true"><i style="height:16px;background:#eff1f4"></i><i style="height:24px;background:#eff1f4"></i><i style="height:32px;background:#e9f1ff"></i><i style="height:40px;background:#e9f1ff"></i><i style="height:48px;background:#2878b9"></i><i style="height:56px;background:#e7a94a"></i></div>
+<dl><div><dt>Post Impressions</dt><dd>+340%</dd></div><div><dt>Inbound Leads</dt><dd class="blue">Consistent</dd></div></dl>
+</div></div>
+</div></section>
+
+<section class="sec soft" id="services"><div class="wrap">
+<div class="intro"><p class="eyebrow">HOW IT WORKS</p><h2>A Three-Pillar System Built for Authority</h2><p>Whether you are starting from zero or refining an established executive presence, every engagement follows a clear, repeatable framework.</p></div>
+<div class="grid3"><article class="card pillar"><span class="badge a"><span class="material-symbols-outlined" aria-hidden="true">explore</span></span><h3>STRATEGIZE</h3><p>Develop personalised LinkedIn growth strategies and personal branding positioning.</p><div class="tick"><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:6.33%"><img src="assets/e4b89654480f5aa1.svg" alt=""></span></span><span>Profile &amp; Audience Positioning</span></div></article><article class="card pillar"><span class="badge b"><span class="material-symbols-outlined" aria-hidden="true">edit_note</span></span><h3>SCRIPT</h3><p>Create engaging, authentic LinkedIn posts, storytelling content, and content calendars.</p><div class="tick"><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:6.33%"><img src="assets/e4b89654480f5aa1.svg" alt=""></span></span><span>Voice-Matched Storytelling</span></div></article><article class="card pillar"><span class="badge c"><span class="material-symbols-outlined" aria-hidden="true">calendar_month</span></span><h3>MANAGE</h3><p>Handle LinkedIn content planning, publishing, consistency, and account management.</p><div class="tick"><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:6.33%"><img src="assets/e4b89654480f5aa1.svg" alt=""></span></span><span>End-to-End Consistency</span></div></article></div></div></section>
+
+<section class="sec dark" id="results"><div class="wrap"><p class="eyebrow">PROVEN IMPACT</p><h2>The Growth Speaks for Itself.</h2><dl class="stats"><div class="stat"><dd>[XX]+</dd><dt>Personal Brands Built</dt></div><div class="stat"><dd>[XX]K+</dd><dt>Organic Impressions</dt></div><div class="stat"><dd>[XX]+</dd><dt>Content Strategies</dt></div><div class="stat"><dd>[XX]%</dd><dt>Client Satisfaction</dt></div></dl></div></section>
+
+<section class="sec soft" id="contact"><div class="wrap contact">
+<div><p class="eyebrow">START TODAY</p><h2>Your LinkedIn Growth<br>Journey Starts Here.</h2>
+<p class="lead">Tell me about your goals, and let's build a LinkedIn presence that opens doors.</p>
+<ul class="perks"><li><span class="ic " style="width:24px;height:24px" aria-hidden="true"><span style="inset:6.25% 4.17%"><img src="assets/411fff27f56cdd74.svg" alt=""></span></span><span>Personalised profile and positioning<br>review before our first call.</span></li><li><span class="ic " style="width:24px;height:24px" aria-hidden="true"><span style="inset:8.33%"><img src="assets/f74e9cf5293139eb.svg" alt=""></span></span><span>Direct response within 1–2 business<br>days with tailored next steps.</span></li></ul></div>
+<form id="leadForm">
+<label>Full Name<input name="name" type="text" placeholder="Alexandra Mercer" autocomplete="name" pattern=".*\S.*" required></label>
+<label>Email Address<span class="field"><span class="ic " style="width:24px;height:24px" aria-hidden="true"><span style="inset:16.67% 8.33%"><img src="assets/4c33b60662a1f031.svg" alt=""></span></span><input name="email" type="email" placeholder="you@company.com" autocomplete="email" required></span></label>
+<label class="full">Phone Number<input name="phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel" pattern=".*\d.*" required></label>
+<button class="btn" type="submit"><span id="btnText">Let's Build Your Brand</span><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:14.66%"><img src="assets/457d9d03550f8d9f.svg" alt=""></span></span></button>
+<p class="status" id="status" role="status" aria-live="polite"></p>
+</form></div></section>
+
+<section class="sec reviews" id="reviews"><div class="wrap"><p class="eyebrow">CLIENT STORIES</p><h2>Don't Just Take My Word for It.</h2><div class="grid3"><article class="review"><div><div class="stars" role="img" aria-label="5 out of 5 stars"><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:3.33% 3.56% 8.44% 3.56%"><img src="assets/f3673f9512fec43f.svg" alt=""></span></span><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:3.33% 3.56% 8.44% 3.56%"><img src="assets/f3673f9512fec43f.svg" alt=""></span></span><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:3.33% 3.56% 8.44% 3.56%"><img src="assets/f3673f9512fec43f.svg" alt=""></span></span><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:3.33% 3.56% 8.44% 3.56%"><img src="assets/f3673f9512fec43f.svg" alt=""></span></span><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:3.33% 3.56% 8.44% 3.56%"><img src="assets/f3673f9512fec43f.svg" alt=""></span></span></div><blockquote>"[Editable placeholder testimonial: Describe how a tailored LinkedIn positioning strategy and consistent storytelling helped this founder attract qualified inbound leads and speaking invitations.]"</blockquote></div><div class="who"><img src="assets/10714f395b01dd2c.png" alt="[Client Name 1]" width="48" height="48"><div><h3>[Client Name 1]</h3><p>[Founder &amp; CEO, Industry]</p></div></div></article><article class="review"><div><div class="stars" role="img" aria-label="5 out of 5 stars"><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:3.33% 3.56% 8.44% 3.56%"><img src="assets/f3673f9512fec43f.svg" alt=""></span></span><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:3.33% 3.56% 8.44% 3.56%"><img src="assets/f3673f9512fec43f.svg" alt=""></span></span><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:3.33% 3.56% 8.44% 3.56%"><img src="assets/f3673f9512fec43f.svg" alt=""></span></span><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:3.33% 3.56% 8.44% 3.56%"><img src="assets/f3673f9512fec43f.svg" alt=""></span></span><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:3.33% 3.56% 8.44% 3.56%"><img src="assets/f3673f9512fec43f.svg" alt=""></span></span></div><blockquote>"[Editable placeholder testimonial: Share how scripting authentic posts and managing the weekly calendar freed up hours while turning profile views into consulting retainers.]"</blockquote></div><div class="who"><img src="assets/1c6092557f6216ae.png" alt="[Client Name 2]" width="48" height="48"><div><h3>[Client Name 2]</h3><p>[Principal Consultant, Advisory]</p></div></div></article><article class="review"><div><div class="stars" role="img" aria-label="5 out of 5 stars"><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:3.33% 3.56% 8.44% 3.56%"><img src="assets/f3673f9512fec43f.svg" alt=""></span></span><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:3.33% 3.56% 8.44% 3.56%"><img src="assets/f3673f9512fec43f.svg" alt=""></span></span><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:3.33% 3.56% 8.44% 3.56%"><img src="assets/f3673f9512fec43f.svg" alt=""></span></span><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:3.33% 3.56% 8.44% 3.56%"><img src="assets/f3673f9512fec43f.svg" alt=""></span></span><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:3.33% 3.56% 8.44% 3.56%"><img src="assets/f3673f9512fec43f.svg" alt=""></span></span></div><blockquote>"[Editable placeholder testimonial: Highlight how building a clear personal brand from scratch opened executive career opportunities and industry recognition.]"</blockquote></div><div class="who"><img src="assets/c9ab8806dd9b0f48.png" alt="[Client Name 3]" width="48" height="48"><div><h3>[Client Name 3]</h3><p>[Executive Coach &amp; Author]</p></div></div></article></div></div></section>
+
+<section class="sec soft" id="faq"><div class="wrap faq"><p class="eyebrow">FAQ</p><h2>Got Questions? Let's Clear Things Up.</h2><div class="list"><details open><summary><span>Can you help me grow from zero followers?</span><span class="ic chev" style="width:24px;height:24px" aria-hidden="true"><span style="inset:33.23% 25% 35.94% 25%"><img src="assets/4bf594db875d028a.svg" alt=""></span></span></summary><p>Yes. Starting from zero is often an advantage because we establish your positioning, optimise your profile, and launch a cohesive content strategy without outdated habits holding you back.</p></details><details><summary><span>What exactly do your LinkedIn services include?</span><span class="ic chev" style="width:24px;height:24px" aria-hidden="true"><span style="inset:33.23% 25% 35.94% 25%"><img src="assets/4bf594db875d028a.svg" alt=""></span></span></summary><p>[Add your answer here]</p></details><details><summary><span>Do I need to create content myself?</span><span class="ic chev" style="width:24px;height:24px" aria-hidden="true"><span style="inset:33.23% 25% 35.94% 25%"><img src="assets/4bf594db875d028a.svg" alt=""></span></span></summary><p>[Add your answer here]</p></details><details><summary><span>How long does it take to see results?</span><span class="ic chev" style="width:24px;height:24px" aria-hidden="true"><span style="inset:33.23% 25% 35.94% 25%"><img src="assets/4bf594db875d028a.svg" alt=""></span></span></summary><p>[Add your answer here]</p></details><details><summary><span>Will you manage my LinkedIn account?</span><span class="ic chev" style="width:24px;height:24px" aria-hidden="true"><span style="inset:33.23% 25% 35.94% 25%"><img src="assets/4bf594db875d028a.svg" alt=""></span></span></summary><p>[Add your answer here]</p></details><details><summary><span>Is personal branding only for business owners?</span><span class="ic chev" style="width:24px;height:24px" aria-hidden="true"><span style="inset:33.23% 25% 35.94% 25%"><img src="assets/4bf594db875d028a.svg" alt=""></span></span></summary><p>[Add your answer here]</p></details></div></div></section>
+</main>
+
+<footer class="dark"><div class="wrap">
+<div class="cta"><div><h2>Let's Make You<br>Impossible to Ignore.</h2><p>Turn your expertise into a recognised, opportunity-generating voice on LinkedIn.</p></div>
+<a class="btn gold" href="#contact">Let's Grow Your LinkedIn <span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:14.66%"><img src="assets/0d9b9264fc07a1ae.svg" alt=""></span></span></a></div>
+<div class="mid"><a class="brand" href="#top"><span class="logo">EV</span><span class="bname">[Brand Logo]</span></a>
+<nav aria-label="Footer navigation"><a href="#services">Services</a><a href="#results">Results</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Get Started</a></nav>
+<div class="social"><a href="#" aria-label="LinkedIn"><span class="ic " style="width:16px;height:16px" aria-hidden="true"><span style="inset:12.5%"><img src="assets/ec3dddcd929f474d.svg" alt=""></span></span></a><a href="#" aria-label="Instagram"><span class="ic " style="width:16px;height:16px" aria-hidden="true"><span style="inset:8.33%"><img src="assets/a08edc641a5111fe.svg" alt=""></span></span></a><a href="#" aria-label="Email inquiry"><span class="ic " style="width:18px;height:18px" aria-hidden="true"><span style="inset:14.66% 6.33%"><img src="assets/40ef14c777999b10.svg" alt=""></span></span></a></div></div>
+<div class="legal"><p>© 2026 [Your Brand Name]. All rights reserved.</p><p>LinkedIn Personal Branding &amp; Growth Strategy</p></div>
+</div></footer>
+
+<script>
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwqyp1GW4O7spEvkf72i9eOnFVb9Da9W18F9EDlB8GhoIfvoH3Coy_HXnqLGzweM-wJ/exec";
+
+// Temporary Figma links, used only if a file is missing from the assets folder
+const REMOTE = "https://www.figma.com/api/mcp/asset/70129a6f-6787-4d89-9a29-b6ec6e092ef8/";
+document.querySelectorAll("img").forEach((img) => {
+  const useRemote = () => {
+    if (img.dataset.remote) return;
+    img.dataset.remote = "1";
+    img.src = REMOTE + img.getAttribute("src").split("/").pop();
+  };
+  img.addEventListener("error", useRemote);
+  if (img.complete && !img.naturalWidth) useRemote();
+});
+
+const form = document.getElementById("leadForm");
+const button = form.querySelector("button");
+const btnText = document.getElementById("btnText");
+const statusBox = document.getElementById("status");
+
+function setSending(sending) {
+  button.disabled = sending;
+  btnText.textContent = sending ? "Sending..." : "Let's Build Your Brand";
+}
+
+function showSuccess() {
+  setSending(false);
+  form.reset();
+  statusBox.className = "status ok";
+  statusBox.textContent = "Thank you! Your details have been sent.";
+}
+
+function showError() {
+  setSending(false);
+  statusBox.className = "status err";
+  statusBox.textContent = "Couldn't send. Please check your connection and try again.";
+}
+
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const name = form.elements.namedItem("name").value.trim();
+  const email = form.elements.namedItem("email").value.trim();
+  const phone = form.elements.namedItem("phone").value.trim();
+
+  setSending(true);
+  statusBox.className = "status";
+
+  const url = SCRIPT_URL + "?" + new URLSearchParams({ name, email, phone });
+  fetch(url, { method: "GET", mode: "no-cors" })
+    .then(() => showSuccess())
+    .catch(() => showError());
+});
+</script>
+</body>
+</html>
